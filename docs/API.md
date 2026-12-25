@@ -2,6 +2,12 @@
 
 All endpoints require an authenticated user except public catalogue reads.
 
+## Profile storage
+
+The current application uses `src/lib/profile/store.ts` to read and upsert `body_profiles` through the Supabase client. The editor requires an application-provided Supabase session. Account integration is still pending. No HTTP profile routes are implemented.
+
+The following routes remain planned.
+
 ## GET /api/profile
 Returns the authenticated user's body profile.
 
